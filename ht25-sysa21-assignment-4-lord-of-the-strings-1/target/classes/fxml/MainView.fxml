@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="750.0" prefWidth="1100.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="se.lu.ics.controllers.MainViewController">
+   <left>
+      <VBox fx:id="leftPane" prefHeight="630.0" prefWidth="226.0" spacing="5.0" BorderPane.alignment="TOP_LEFT">
+         <padding>
+            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+         </padding>
+         <children>
+            <Label fx:id="titel" text="Persons" />
+            <ListView fx:id="personListView" prefHeight="226.0" prefWidth="306.0" />
+            <TextField fx:id="personIdField" prefHeight="26.0" prefWidth="285.0" promptText="ID number" />
+            <TextField fx:id="personNameField" promptText="Name" />
+            <TextField fx:id="personAgeField" promptText="Age" />
+            <VBox prefHeight="233.0" prefWidth="306.0" spacing="10.0">
+               <children>
+                  <Button mnemonicParsing="false" onAction="#onAddPerson" prefHeight="30.0" prefWidth="150.0" text="Add person">
+                     <VBox.margin>
+                        <Insets top="5.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button mnemonicParsing="false" onAction="#onRemovePerson" prefHeight="30.0" prefWidth="150.0" text="Remove person" />
+                  <Button mnemonicParsing="false" onAction="#onFindPerson" prefHeight="30.0" prefWidth="150.0" text="Find person" />
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <VBox fx:id="rightPane" prefHeight="572.0" prefWidth="774.0" spacing="5.0" BorderPane.alignment="TOP_LEFT">
+         <padding>
+            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+         </padding>
+         <children>
+            <Label fx:id="titel" text="Account for selected persons">
+               <VBox.margin>
+                  <Insets left="10.0" />
+               </VBox.margin></Label>
+            <ListView fx:id="accountListView" prefHeight="118.0" prefWidth="754.0">
+               <VBox.margin>
+                  <Insets left="10.0" right="5.0" />
+               </VBox.margin></ListView>
+            <TextField fx:id="accountNumberField" promptText="Account number">
+               <VBox.margin>
+                  <Insets left="10.0" right="5.0" />
+               </VBox.margin></TextField>
+            <Button mnemonicParsing="false" onAction="#onAddAccount" prefWidth="120.0" text="Add account">
+               <VBox.margin>
+                  <Insets left="10.0" />
+               </VBox.margin></Button>
+            <HBox prefHeight="33.0" prefWidth="754.0" spacing="10.0">
+               <children>
+                  <TextField fx:id="amountField" promptText="Amount">
+                     <HBox.margin>
+                        <Insets left="10.0" />
+                     </HBox.margin></TextField>
+               </children>
+            </HBox>
+            <VBox prefHeight="29.0" prefWidth="1048.0" spacing="5.0">
+               <children>
+                  <Button mnemonicParsing="false" onAction="#onDeposit" prefHeight="100.0" prefWidth="120.0" text="Deposit">
+                     <VBox.margin>
+                        <Insets left="10.0" />
+                     </VBox.margin></Button>
+                  <Button mnemonicParsing="false" onAction="#onWithdraw" prefHeight="100.0" prefWidth="120.0" text="Withdraw">
+                     <VBox.margin>
+                        <Insets left="10.0" />
+                     </VBox.margin></Button>
+               </children>
+            </VBox>
+            <VBox prefHeight="200.0" prefWidth="100.0" spacing="5.0" VBox.vgrow="ALWAYS">
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding>
+               <children>
+                  <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0" spacing="10.0">
+                     <children>
+                        <Button mnemonicParsing="false" onAction="#onShowTotalForPerson" text="Total (Selected person)" />
+                        <Button mnemonicParsing="false" onAction="#onShowTotalAll" text="Total (All persons)" />
+                        <Button mnemonicParsing="false" onAction="#onPrintAccountsForPerson" text="Print accounts (Person)" />
+                        <Button mnemonicParsing="false" onAction="#onPrintAllPersons" text="Print all persons" />
+                        <Button mnemonicParsing="false" onAction="#onClearOutput" text="Clear output" />
+                     </children>
+                  </HBox>
+                  <TextArea fx:id="outputTextArea" prefHeight="200.0" prefWidth="734.0" wrapText="true" VBox.vgrow="ALWAYS">
+                     <font>
+                        <Font name="Monospaced Regular" size="14.0" />
+                     </font>
+                  </TextArea>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </center>
+   <top>
+      <HBox fx:id="topPane" prefHeight="100.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <children>
+            <Label fx:id="topLogo" prefHeight="120.0" prefWidth="1100.0" text="ThreeAccount Max Bank™️">
+               <padding>
+                  <Insets left="50.0" />
+               </padding>
+               <font>
+                  <Font name="Times New Roman" size="14.0" />
+               </font>
+            </Label>
+         </children>
+      </HBox>
+   </top>
+   <bottom>
+      <StackPane fx:id="bottomPane" prefHeight="20.0" prefWidth="1100.0" BorderPane.alignment="CENTER">
+         <children>
+            <Label fx:id="bottomText" text="© 2025 ThreeAccount Max Bank. All rights reserved. Attempting a fourth account is a crime." />
+         </children>
+      </StackPane>
+   </bottom>
+</BorderPane>

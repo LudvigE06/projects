@@ -1,0 +1,218 @@
+.root {
+    -fx-font-family: "Inter", "Segoe UI", sans-serif;
+    -fx-font-size: 15px;
+
+    -fx-background-color:
+        linear-gradient(to bottom, #adb5bd, #6c757d);
+    -fx-text-fill: #000000;
+}
+
+#topPane {
+    -fx-background-color: #131313;
+    -fx-font-family: "Didot", "Menlo", "Monospaced";
+    -fx-font-style: italic;
+}
+
+#leftPane {
+    -fx-background-color: #262625;
+}
+
+#rightPane {
+    -fx-background-color: #777674;
+}
+
+#bottomPane {
+    -fx-background-color: #131313;
+    -fx-font-family: "Inter", "Menlo", "Monospaced";
+    -fx-alignment: center;
+    -fx-padding: 10 0 10 0;
+}
+
+#bottomText {
+    -fx-text-fill: #ffffff;
+}
+
+#titles {
+    -fx-text-fill: #ffffff;
+}
+
+#topLogo {
+    -fx-font-size: 45px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #efd395;
+    -fx-padding: 20px;
+}
+
+#titel {
+    -fx-font-size: 17px;
+    -fx-text-fill: #ffffff;
+    -fx-font-family: "Inter", "Menlo", "Monospaced";
+    -fx-font-weight: bold;
+}
+
+.border-pane {
+    -fx-background-insets: 0;
+    -fx-padding: 10;
+}
+
+.vbox {
+    -fx-spacing: 6;
+}
+
+.hbox {
+    -fx-spacing: 8;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.label {
+    -fx-text-fill: #f5f5f5;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 3 0;
+}
+
+.vbox>.label:first-child {
+    -fx-font-size: 14px;
+    -fx-text-fill: #000000;
+}
+
+.list-view {
+    -fx-background-color: #f0f2f0;
+    -fx-background-insets: 0;
+    -fx-padding: 4;
+    -fx-border-color: #ffffff;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.list-cell {
+    -fx-padding: 4 6 4 6;
+    -fx-font-size: 13px;
+    -fx-text-fill: #222;
+    -fx-background-color: transparent;
+}
+
+.list-cell:filled:hover {
+    -fx-background-color: #ffffff;
+}
+
+.list-cell:filled:selected,
+.list-cell:filled:selected:focused {
+    -fx-background-color: #cfae6d;;
+    -fx-text-fill: #1a1a1a;
+}
+
+
+.list-view:disabled {
+    -fx-opacity: 0.5;
+}
+
+.text-input {
+    -fx-background-color: #f3f4f6;
+    -fx-text-fill: #000000;
+    -fx-highlight-fill: #cfae6d;
+    -fx-highlight-text-fill: #000000;
+    -fx-border-color: #e5e7eb;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 6 8 6 8;
+}
+
+.text-input:focused {
+    -fx-border-color: #efd395;
+    -fx-effect: dropshadow(three-pass-box, rgba(37, 99, 235, 0.25), 6, 0, 0, 0);
+}
+
+.text-input:disabled {
+    -fx-opacity: 0.6;
+}
+
+.text-field {
+    -fx-pref-height: 28;
+}
+
+.text-field {
+    -fx-pref-height: 28;
+    -fx-prompt-text-fill: #9ca3af;
+}
+
+.text-area {
+    -fx-font-family: "Inter", "Menlo", "Monospaced";
+    -fx-font-size: 14px;
+    -fx-wrap-text: true;
+    -fx-prompt-text-fill: #9ca3af;
+}
+
+.text-area {
+    -fx-font-family: "Inter", "Menlo", "Monospaced";
+    -fx-font-size: 14px;
+    -fx-wrap-text: true;
+    -fx-prompt-text-fill: #9ca3af;
+}
+
+.text-area .content {
+    -fx-background-color: #f3f4f6;
+    -fx-padding: 6;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+}
+
+.button {
+    -fx-font-family: "Inter", "Segoe UI", sans-serif;
+    -fx-font-size: 14px;
+    -fx-font-weight: 500;
+    -fx-padding: 6 20 6 20;
+    -fx-min-height: 32;
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+    -fx-background-insets: 0, 1;
+    -fx-background-color:
+        linear-gradient(#3a3a3a, #1f1f1f),
+        linear-gradient(#262626, #141414);
+    -fx-border-color: #555555;
+    -fx-border-width: 1;
+    -fx-text-fill: #f5f5f5;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.45), 6, 0, 0, 2);
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color:
+        linear-gradient(#242424, #101010),
+        linear-gradient(#191919, #050505);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.6), 4, 0, 0, 1);
+}
+
+.button:armed {
+    -fx-background-color:
+        linear-gradient(#242424, #101010),
+        linear-gradient(#191919, #050505);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.6), 3, 0, 0, 1);
+}
+
+.button:focused {
+    -fx-border-color: #efd395;
+    -fx-border-width: 1;
+}
+
+#outputTextArea {
+    -fx-font-family: "Inter", "Menlo", "Monospaced";
+    -fx-font-size: 14px;
+    -fx-wrap-text: true;
+    -fx-background-insets: 0;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #d1d5db;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 10, 0, 0, 3);
+}
+
+#outputTextArea .content {
+    -fx-background-color: #f3f4f6;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-padding: 8;
+}
+
+* {
+    -fx-accent: #cfae6d;
+}
