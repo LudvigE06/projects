@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="se.lu.ics.controllers.MetadataViewController"
+      stylesheets="@../css/style.css"
+      spacing="14"
+      prefWidth="800"
+      prefHeight="550">
+
+    <padding>
+        <Insets top="25" right="30" bottom="25" left="30"/>
+    </padding>
+
+    <VBox spacing="5">
+        <Label text="Database Metadata"
+               style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+        <Label text="Browse tables, columns, and keys in the database"
+               style="-fx-text-fill: gray;"/>
+    </VBox>
+
+    <GridPane hgap="20" vgap="14" VBox.vgrow="ALWAYS">
+        <columnConstraints>
+            <ColumnConstraints percentWidth="50" hgrow="ALWAYS"/>
+            <ColumnConstraints percentWidth="50" hgrow="ALWAYS"/>
+        </columnConstraints>
+        <rowConstraints>
+            <RowConstraints percentHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints percentHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints percentHeight="20" vgrow="ALWAYS"/>
+        </rowConstraints>
+
+        <VBox spacing="6" GridPane.columnIndex="0" GridPane.rowIndex="0">
+            <Label text="Tables"
+                   style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+            <TableView fx:id="tableNamesTable" VBox.vgrow="ALWAYS">
+                <columnResizePolicy>
+                    <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+                </columnResizePolicy>
+                <placeholder>
+                    <Label text="No tables found"/>
+                </placeholder>
+                <columns>
+                    <TableColumn fx:id="tableNameColumn" text="Table Name"/>
+                </columns>
+            </TableView>
+        </VBox>
+
+        <VBox spacing="6" GridPane.columnIndex="1" GridPane.rowIndex="0">
+            <Label text="Columns"
+                   style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+            <TableView fx:id="columnNamesTable" VBox.vgrow="ALWAYS">
+                <columnResizePolicy>
+                    <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+                </columnResizePolicy>
+                <placeholder>
+                    <Label text="No columns found"/>
+                </placeholder>
+                <columns>
+                    <TableColumn fx:id="columnTableNameColumn" text="Table Name"/>
+                    <TableColumn fx:id="columnNameColumn" text="Column Name"/>
+                </columns>
+            </TableView>
+        </VBox>
+
+        <VBox spacing="6" GridPane.columnIndex="0" GridPane.rowIndex="1">
+            <Label text="Primary Keys"
+                   style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+            <TableView fx:id="primaryKeyNamesTable" VBox.vgrow="ALWAYS">
+                <columnResizePolicy>
+                    <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+                </columnResizePolicy>
+                <placeholder>
+                    <Label text="No primary keys found"/>
+                </placeholder>
+                <columns>
+                    <TableColumn fx:id="primaryKeyTableNameColumn" text="Table Name"/>
+                    <TableColumn fx:id="primaryKeyNameColumn" text="Primary Key Columns"/>
+                </columns>
+            </TableView>
+        </VBox>
+
+        <VBox spacing="6" GridPane.columnIndex="1" GridPane.rowIndex="1">
+            <Label text="Product Columns"
+                   style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+            <TableView fx:id="productColumnNamesTable" VBox.vgrow="ALWAYS">
+                <columnResizePolicy>
+                    <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+                </columnResizePolicy>
+                <placeholder>
+                    <Label text="No Product columns found"/>
+                </placeholder>
+                <columns>
+                    <TableColumn fx:id="productColumnNameColumn" text="Product Column Name"/>
+                </columns>
+            </TableView>
+        </VBox>
+
+        <VBox spacing="6" GridPane.columnIndex="0" GridPane.rowIndex="2"
+              GridPane.columnSpan="2">
+            <Label text="Largest Table"
+               style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+            <TableView fx:id="largestTableTable" VBox.vgrow="ALWAYS">
+                <columnResizePolicy>
+                    <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+                </columnResizePolicy>
+                <placeholder>
+                    <Label text="No tables found"/>
+                </placeholder>
+                <columns>
+                    <TableColumn fx:id="largestTableColumn" text="Table and Row Count"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </GridPane>
+
+</VBox>

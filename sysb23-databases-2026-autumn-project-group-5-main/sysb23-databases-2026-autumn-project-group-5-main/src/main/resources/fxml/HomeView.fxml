@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:id="homeRoot"
+      fx:controller="se.lu.ics.controllers.HomeViewController"
+      stylesheets="@../css/style.css"
+      alignment="TOP_CENTER"
+      spacing="30"
+      style="-fx-background-color: #F3F6FB;">
+
+    <padding>
+        <Insets top="60" right="40" bottom="40" left="40"/>
+    </padding>
+
+    <!-- Welcome text -->
+    <Label text="Welcome to Marvix"
+           style="-fx-font-size: 32px;
+                  -fx-font-weight: bold;
+                  -fx-text-fill: #14213D;"/>
+
+    <Label text="Manage your customers, products and orders in one place."
+           style="-fx-font-size: 15px;
+                  -fx-text-fill: #64748B;"/>
+
+    <!-- Three main sections -->
+    <HBox spacing="20" alignment="CENTER" maxWidth="850">
+
+        <!-- CUSTOMERS -->
+        <VBox spacing="15"
+              prefWidth="250"
+              prefHeight="200"
+              style="-fx-background-color: white;
+                     -fx-background-radius: 12;
+                     -fx-padding: 25;">
+
+            <Label text="Customers"
+                   style="-fx-font-size: 21px;
+                          -fx-font-weight: bold;"/>
+
+            <Label text="View and manage customer information."
+                   wrapText="true"/>
+
+            <Region VBox.vgrow="ALWAYS"/>
+
+            <Button text="Open Customers →"
+                    onAction="#handleOpenCustomers"/>
+        </VBox>
+
+        <!-- PRODUCTS -->
+        <VBox spacing="15"
+              prefWidth="250"
+              prefHeight="200"
+              style="-fx-background-color: white;
+                     -fx-background-radius: 12;
+                     -fx-padding: 25;">
+
+            <Label text="Products"
+                   style="-fx-font-size: 21px;
+                          -fx-font-weight: bold;"/>
+
+            <Label text="Manage the Marvix product catalog."
+                   wrapText="true"/>
+
+            <Region VBox.vgrow="ALWAYS"/>
+
+            <Button text="Open Products →"
+                    onAction="#handleOpenProducts"/>
+        </VBox>
+
+        <!-- ORDERS -->
+        <VBox spacing="15"
+              prefWidth="250"
+              prefHeight="200"
+              style="-fx-background-color: white;
+                     -fx-background-radius: 12;
+                     -fx-padding: 25;">
+
+            <Label text="Orders"
+                   style="-fx-font-size: 21px;
+                          -fx-font-weight: bold;"/>
+
+            <Label text="View and manage customer orders."
+                   wrapText="true"/>
+
+            <Region VBox.vgrow="ALWAYS"/>
+
+            <Button text="Open Orders →"
+                    onAction="#handleOpenOrders"/>
+        </VBox>
+
+    </HBox>
+
+</VBox>

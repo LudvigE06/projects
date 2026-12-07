@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<!--
+    "Filter by Products" window, opened by "Filter by Products…" on the Orders tab.
+    The user ticks products, and the Orders tab then shows the orders that contain all of them.
+    Ticking every product shows the orders that contain every type of product.
+    Uses the same look as the product form (the product-dialog style in style.css).
+-->
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="se.lu.ics.controllers.ProductFilterDialogController"
+      stylesheets="@../css/style.css"
+      styleClass="product-dialog"
+      spacing="15"
+      prefWidth="400">
+
+    <padding>
+        <Insets top="25" right="25" bottom="25" left="25"/>
+    </padding>
+
+    <Label text="Filter by Products"
+           style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+    <Label text="Shows the orders that contain all of the ticked products."
+           wrapText="true"/>
+
+    <CheckBox fx:id="selectAllCheckBox"
+              text="Select all products"
+              onAction="#handleSelectAll"/>
+
+    <ListView fx:id="productListView"
+              prefHeight="240"/>
+
+    <Label fx:id="errorLabel"
+           styleClass="error-label"
+           visible="false"
+           managed="false"
+           wrapText="true"/>
+
+    <HBox alignment="CENTER_RIGHT" spacing="10">
+        <Button fx:id="cancelButton"
+                text="Cancel"
+                onAction="#handleCancel"/>
+
+        <Button text="Show Orders"
+                defaultButton="true"
+                onAction="#handleShowOrders"/>
+    </HBox>
+
+</VBox>

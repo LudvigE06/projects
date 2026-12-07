@@ -1,0 +1,149 @@
+/* Background */
+.root {
+    -fx-font-family: "Arial";
+    -fx-background-color:#F3F6FB;
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: #E2E8F0;
+    -fx-text-fill: #334155;
+    -fx-background-radius: 8;
+    -fx-padding: 10 18;
+    -fx-cursor: hand;
+}
+
+/* Button hover effect */
+.button:hover {
+    -fx-background-color: #CBD5E1;
+}
+
+/* Text fields */
+.text-field {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 8;
+    -fx-padding: 10;
+}
+
+/* Tables */
+.table-view {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-color: #E2E8F0;
+    -fx-border-radius: 10;
+}
+
+/* Table headers */
+.table-view .column-header {
+    -fx-background-color: #EFF6FF;
+}
+
+/* MAIN VIEW */
+
+/* Menu bar */
+.menu-bar {
+    -fx-background-color: white;
+    -fx-padding: 8 15;
+    -fx-border-color: transparent transparent #E2E8F0 transparent;
+}
+
+/* Menu text */
+.menu-bar .label {
+    -fx-text-fill: #334155;
+    -fx-font-size: 13px;
+}
+
+/* TabPane */
+.main-tabs {
+    -fx-background-color: #F3F6FB;
+}
+
+/* Background behind tabs */
+.main-tabs .tab-header-area {
+    -fx-background-color: white;
+    -fx-padding: 5 15 0 15;
+}
+
+.main-tabs .tab-header-background {
+    -fx-background-color: white;
+}
+
+/* Individual tabs */
+.main-tabs .tab {
+    -fx-background-color: transparent;
+    -fx-background-radius: 8 8 0 0;
+    -fx-padding: 10 20;
+}
+
+/* Tab text */
+.main-tabs .tab .tab-label {
+    -fx-text-fill: #64748B;
+    -fx-font-size: 14px;
+    -fx-font-weight: normal;
+}
+
+/* Hover */
+.main-tabs .tab:hover {
+    -fx-background-color: #EFF6FF;
+}
+
+/* Selected tab */
+.main-tabs .tab:selected {
+    -fx-background-color: #DBEAFE;
+}
+
+/* Selected tab text */
+.main-tabs .tab:selected .tab-label {
+    -fx-text-fill: #2563EB;
+    -fx-font-weight: bold;
+}
+
+/* Remove default focus border */
+.main-tabs .tab:focused {
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+/* Content background */
+.main-tabs .tab-content-area {
+    -fx-background-color: #F3F6FB;
+}
+
+/* PRODUCT DIALOG */
+
+.product-dialog {
+    -fx-background-color: #F3F6FB;
+    -fx-padding: 30;
+}
+
+.product-dialog .label {
+    -fx-text-fill: #334155;
+    -fx-font-size: 14px;
+}
+
+.product-dialog .text-field {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 8;
+    -fx-padding: 10;
+}
+
+/* Delete button */
+.delete-button {
+    -fx-background-color: #F87171;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+}
+
+/* When hovering over the delete button */
+.delete-button:hover {
+    -fx-background-color: #B91C1C;
+}
+
+/* Error label */
+.label.error-label {
+    -fx-text-fill: red;
+}
